@@ -77,7 +77,7 @@
       <h2>Receba as Notícias em Primeira Mão</h2>
       <p>Cadastre seu e-mail para receber boletins diários com as principais novidades da tecnologia.</p>
 
-      <form class="form-newsletter">
+      <form class="form-newsletter"class="form-newsletter" onsubmit="alert('Obrigado pela inscrição! Fique atento ao seu e-mail.'); console.log('Novo cadastro de newsletter recebido.'); return false;">
         <div class="campo-grupo">
           <label for="nome">Nome Completo</label>
           <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
@@ -99,5 +99,15 @@
     <p>Desenvolvido na disciplina de Programação Web 1.</p>
   </footer>
 
+  <footer class="rodape-site" id="contato">
+  <p>&copy; 2026 Portal de Notícias ETEC - Todos os direitos reservados.</p>
+  <p>Desenvolvido na disciplina de Programação Web 1.</p>
+
+  <!-- Botão de suporte com evento inline -->
+  <button onclick="alert('Suporte técnico: suporte@etecnews.com.br')" class="btn-suporte">Falar com Suporte</button>
+</footer>
+
+     <!-- Conexão com o arquivo de lógica JavaScript -->
+  <script src="script.js"></script>
 </body>
 </html>

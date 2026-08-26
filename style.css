@@ -285,3 +285,17 @@ body {
     grid-column: span 1;
   }
 }
+.btn-suporte {
+  background-color: #ffcc00;
+  color: #003366;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-suporte:hover {
+  background-color: #e6b800;
+}
